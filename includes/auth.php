@@ -9,7 +9,7 @@ Assessment: Practical Work 1
 Academic Session: Session II : 2026/2027
 */
 
-const TIMEOUT_SECONDS = 10; 
+const TIMEOUT_SECONDS = 600; 
 
 session_set_cookie_params([
     'httponly' => true,
